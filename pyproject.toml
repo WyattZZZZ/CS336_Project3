@@ -1,0 +1,17 @@
+[project]
+name = "cs336-project3"
+version = "0.1.0"
+description = "Text-to-SQL using a local LLM against the Rutgers HMDA mortgage database"
+requires-python = ">=3.11"
+dependencies = [
+    "llama-cpp-python",
+    "pandas",
+    "sqlalchemy",
+    "psycopg2-binary",
+    "paramiko",
+    "gradio",
+]
+
+[project.scripts]
+generate-sql = "generate_sql:main"
+run-query    = "ilab_script:main"

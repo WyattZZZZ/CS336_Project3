@@ -1,0 +1,2 @@
+echo "Downloading Qwen2.5-3B-Instruct-Q4_K_S.gguf..."
+curl -o ./Qwen2.5-3B-Instruct-Q4_K_S.gguf https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF/resolve/800aa9f20d3b6e8bdd8e20de85debef80b18cf21/Qwen2.5-3B-Instruct-Q4_K_S.gguf
